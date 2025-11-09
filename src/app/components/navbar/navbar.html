@@ -1,0 +1,33 @@
+<section>
+
+    <div class="navbar-fixed">
+
+  <nav>
+    <div class="nav-wrapper teal darken-1 ">
+      <a href="#" data-target="slide-out" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+      <ul id="nav-mobile" class=" hide-on-med-and-down" *ngFor="let item of btnNav">
+        <li><a [href]="item.ref">{{item.titulo}}</a></li>
+      </ul>
+      <a href="#" class="brand-logo right"><img src="../../../../img/favicon-76x76.png" alt=""></a>
+    </div>
+  </nav>
+   
+  </div>
+
+<ul id="slide-out" class="sidenav">
+    <li><div class="user-view">
+      <div class="background teal darken-1">
+      </div>
+      <a href="#user"><img class="circle" src="../../../../img/ProfilePhoto.png"></a>
+      <a href="#name"><span class="white-text name">Manuel Padilla</span></a>
+      <a href="#email"><span class="white-text email">manuel@hotmail.com</span></a>
+    </div></li>
+
+
+    <div *ngFor="let item of btnNav">
+    <li><a class="waves-effect" [href]="item.ref">{{item.titulo}}</a></li>
+    <li><div class="divider"></div></li>
+    </div>
+  </ul>
+
+</section>

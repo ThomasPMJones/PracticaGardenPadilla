@@ -1,0 +1,128 @@
+<section id="formulario">
+
+    <form action="" id="form1">
+        <input type="hidden" name="$key" >
+    <div class="container">
+        <div class="row">
+            <div class="col s12 center-align letraUno">
+                <h1>Contáctanos</h1>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col s12 input-field">
+                
+                <input type="text" name="nombre"   id="nombre" pattern="[A-Za-z\sÁáÉéÍíÓóÚúÜüÑñ]{10,70}" minlength="10" maxlength="70" required>
+
+                <label class="rojo" for="nombre">* Nombre completo</label>
+            
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col s12 input-field">
+                
+                <input type="text" name="telefono"   id="telefono" pattern="[0-9]{10}" minlength="10" maxlength="10" required>
+
+                <label class="rojo" for="telefono">* Teléfono completo</label>
+            
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col s12 input-field">
+                
+                <input type="text" name="email"   id="email" maxlength="70" required>
+
+                <label class="rojo" for="email">* Correo electrónico</label>
+            
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col s12 input-field">
+                
+                <ul>
+
+                    <li><label ><input type="radio" name="genero" id="genero" value="Masculino"  ><span>Hombre</span></label></li>
+
+                        <br>
+
+                    <li><label><input type="radio" name="genero" id="genero" value="Femenino"  ><span>Mujer</span></label></li>
+
+                        <br>
+
+                    <li><label><input type="radio" name="genero" id="genero" value="Alienígena"><span>Alienígena</span></label></li>
+
+                </ul>
+            
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col s12 center-align input-field">
+                
+                <label class="rojo" for="nacionalidad">Nacionalidad</label>
+
+                <select name="nacionalidad" id="nacionalidad">
+
+                    <option value="">[Selecciona tu nacionalidad]</option>
+                    <option value="mexa" data-icon="assets/img/nac1.png"  >Mexican@</option>
+                    <option value="extr" data-icon="assets/img/nac2.png"  >Extranger@</option>
+
+                </select>
+            
+            
+            </div>
+        </div>
+
+
+        <div class="row">
+            <div class="col s12 center-align input-field" >
+
+                <textarea name="comentarios"id="comentarios" class="materialize-textarea" pattern="[A-Za-z\sÁáÉéÍíÓóÚúÜüÑñ]{10,200}" minlength="10" maxlength="200" required></textarea>
+
+                <label class="rojo" for="comentarios">Deja tus comentarios aquí...</label>
+
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col s12">
+<span class="rojo"> ¿Aceptas el aviso de privacidad?</span>
+                <div class="switch">
+                    <label>
+                      No Acepto
+                      <input type="checkbox" name="aviso" >
+                      <span class="lever"></span>
+                      Acepto
+                    </label>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col s12 center-align">
+                
+                
+                <input class="btn red waves-effect" type="submit" value="Guardar" id="form1" >
+                &nbsp; &nbsp; &nbsp;
+                <input class="btn blue waves-effect" type="reset" value="Cancelar" >
+            
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col s12">
+                
+                
+                <span class="rojo">Los campos marcados con rojo, son obligatorios.</span>
+            
+            
+            </div>
+        </div>
+
+    </div>
+    </form>
+</section>
